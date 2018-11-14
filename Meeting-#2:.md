@@ -14,4 +14,4 @@
 Olivia Benattass has quit the project.  
 Ilia Smagloy is on his week off.
 
-We began by looking at Yossi's comments on our issues. Then we each worked on coverage, issue #37, #8, and general Github maintenance.
+We began by looking at Yossi's comments on our issues. Then we each worked on coverage, issues #37, #8, and general Github maintenance.
