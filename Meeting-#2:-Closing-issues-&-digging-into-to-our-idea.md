@@ -1,6 +1,6 @@
-**Location: Taub 235**
-**Date: 14.11.18**
-**Time: 08:30**
+**Location: Taub 235**  
+**Date: 14.11.18**  
+**Time: 08:30**  
 
 **Attendance:**
 1. Eric Kiel
