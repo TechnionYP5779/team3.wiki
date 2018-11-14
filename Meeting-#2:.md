@@ -10,8 +10,11 @@
 3. Anny Firer
 4. Elad Yundler
 5. Daniela Dagan
+6. Boaz Rosenan
 
 Olivia Benattass has quit the project.  
 Ilia Smagloy is on his week off.
 
 We began by looking at Yossi's comments on our issues. Then we each worked on coverage, issues #37, #8, and general Github maintenance.
+
+Then after Boaz came we began discussing our project idea together. We explored the domain of creating a platform to help teachers create more engaging and interactive lesson plans. We discussed the merits and demerits of existing systems like Kahoot and Moodle, and thought about what we could contribute.
