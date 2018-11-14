@@ -11,7 +11,7 @@
 4. Elad Yundler
 5. Daniela Dagan
 
-Olivia Benattass has quit the project.
+Olivia Benattass has quit the project.  
 Ilia Smagloy is on his week off.
 
-blabalaaaaaa
+We began by looking at Yossi's comments on our issues.
