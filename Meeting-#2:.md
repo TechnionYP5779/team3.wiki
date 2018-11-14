@@ -9,8 +9,9 @@
 2. Yaniv Baldinger
 3. Anny Firer
 4. Elad Yundler
-5. Olivia Benattass
-6. Daniela Dagan
+5. Daniela Dagan
 
+Olivia Benattass has quit the project.
 Ilia Smagloy is on his week off.
+
 blabalaaaaaa
