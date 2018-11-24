@@ -10,12 +10,12 @@ Attendance
 
 Reason to meet
 
-    We decided to meet to discuss and polish our project idea.
+ We decided to meet to discuss and polish our project idea.
  Everyone in team who has something to say about the topic was invited to participate.
 
 Summary
 
-    We decided that we should make a little reaserch of what are the needs of our potential clients:
+ We decided that we should make a little reaserch of what are the needs of our potential clients:
  middle\high schools. We agreed on two ways to do the reaserch:
 1. Write letters(emails) to administration of some schools to ask them which school app they need. Ilia in charge.
 2. Making a public survey to allow all the teachers and students who interested to tell us which of feachers we discussed till know are most important to them. Daniela in charge.
