@@ -2,6 +2,7 @@
 *Location:* Taub terrace<br>
 *Date:* 28/11/18<br>
 *Time:* 10:30-12:30<br>
+<br>
 *Attendance:*
 1. Eric Kiel
 2. Yaniv Baldinger
