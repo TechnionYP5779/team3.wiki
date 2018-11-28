@@ -1,6 +1,6 @@
 *Location:* Taub 237<br>
 *Date:* 07.11.18<br>
-*Time:* 11:30<br>
+*Time:* 08:30-12:30<br>
 <br>
 *Attendance:*
 1. Eric Kiel
