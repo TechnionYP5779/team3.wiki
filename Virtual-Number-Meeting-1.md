@@ -1,4 +1,4 @@
-## Virtual Number Meeting 1
+## Virtual Number Meeting 1: How to approach the client
 *Location:* Skype<br>
 *Date:* 24.11.18<br>
 *Time:* 19:00-20:00<br>
