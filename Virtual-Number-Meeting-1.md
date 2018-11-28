@@ -6,7 +6,9 @@
 2. Daniela Dagan
 3. Ilia Smagloy
 <br>
+
 ### Meeting Goal
+
 We decided to meet to discuss and polish our project idea.  Everyone in the team who has something to say about the topic was invited to participate.
 
 ### Summary
