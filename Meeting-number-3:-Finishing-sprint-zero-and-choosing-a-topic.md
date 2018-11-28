@@ -1,26 +1,25 @@
-**Location: Taub 235**
-**Date: 21.11.18**
-**Time: 08:30-12:30**
+*Location:* Taub 235<br>
+*Date:* 21.11.18<br>
+*Time:* 08:30-12:30<br>
+<br>
+*Attendance:*
+1. Eric Kiel
+2. Yaniv Baldinger
+3. Anny Firer
+4. Elad Yundler
+5. Daniela Dagan
+6. Ilia Smagloy
 
-**6 Attendance**
-
-* Eric Kiel
-* Yaniv Baldinger
-* Anny Firer
-* Elad Yundler
-* Daniela Dagan
-* Ilia Smagloy
-
-**Summary**
+### Summary
 We discussed our main project idea an Interactive System for Classroom Managment.
 
-## Main project idea:
+### Main project idea:
 The idea is to build a system where the teacher can easily build a lesson plan, including exercises the students can answer via their mobiles as well as ask questions anonymously in real time.
 We also want to allow the teachers to share their lessons plans (build via our system) which will save teacher time and will help in improving their teaching techniques.
 
-## Main features:
+### Main features:
 
-### Plan for First Sprint
+**Plan for First Sprint**
 
 *Building lesson plan:*
 * Adding explanations
@@ -34,7 +33,7 @@ The teacher can start a lesson any time he wishes. Allowing students to login an
 *Exercises in lesson:*
 The lesson plan includes exercises and questions which are displayed for the class and every student can answer those questions via his mobile. The teacher can view the answers in real time.
 
-### Plan for Second Sprint
+**Plan for Second Sprint**
 
 *Questions during the lesson:*
 Shy students can now ask the teacher questions via the system and the teacher can view those anonymous questions.
