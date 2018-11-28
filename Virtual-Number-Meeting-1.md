@@ -1,5 +1,3 @@
-**Virtual Number Meeting 1: How to approach the client**
-<br>
 *Date:* 24.11.18<br>
 *Time:* 19:00-20:00<br>
 <br>
