@@ -1,4 +1,3 @@
-*Meeting Number 4:* Reevaluate workflow and opening issues for the parking project.<br>
 *Location:* Taub terrace<br>
 *Date:* 28/11/18<br>
 *Time:* 10:30-12:30<br>
@@ -12,16 +11,16 @@
 6. Daniela Dagan
 
 ### New Git workflow:
-*Pull*
+**Pull**
 1. git checkout master
 2. git pull
-*Push*
+**Push**
 1. git checkout -b feature-branch
 2. git status
 3. git add .
 4. git commit -m "relevant comment"
 5. git push
-*Approve Pull Requests*
+**Approve Pull Requests**
 1. Go to tab Pull Requests in github
 2. Find the request
 3. Review it
