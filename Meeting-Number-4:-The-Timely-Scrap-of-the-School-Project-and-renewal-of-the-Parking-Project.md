@@ -1,6 +1,6 @@
 *Location:* Taub "Cage"<br>
 *Date:* 28.11.18<br>
-*Time:* 09:30<br>
+*Time:* 09:30-10:30<br>
 <br>
 *Attendance:*
 1. Eric Kiel
