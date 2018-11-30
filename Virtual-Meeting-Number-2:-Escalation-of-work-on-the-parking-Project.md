@@ -1,5 +1,5 @@
 Date: 30.11.18
-Time: 11:00-12:30
+Time: 11:00-13:00
 Location: The Virtual Hub of Skype
 
 Attendance:
