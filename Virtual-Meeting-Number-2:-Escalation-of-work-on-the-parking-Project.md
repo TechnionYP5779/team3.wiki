@@ -26,28 +26,40 @@ Summary of Progress Since Wednesday:
 
 Further Progress Discussion:
 1. Anny: Every DB entry needs a class. How to we put in data?
+
    Eric: In practice you have tables and you need to enter rows into them. You should be able to do it with different classes (API allows further work with it). Let's do DBManager class.
+
    Yaniv: We should do different classes for different types of object.
+
    Eric: DBManager should be useful though. DBManager is the only class to work with the DB itself and it brings you back the data in the generic classes we've built.
+
 Issues: 
 * Create classes for objects. UPDATE(See 2) Add class for user register.
 * Create class for DBManager.
 * Connect DBManager to SQLite(In the future).
 
 2. Daniella: We need to create the web pages.
+
    Eric: CoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCoolCool.
-         BUT, we should divide the work to at least 2 people. If we have a register - we should add in the DB user registers.
+BUT, we should divide the work to at least 2 people. If we have a register - we should add in the DB user registers.
+
 Issues:
 * Create Home Page (For unregistered users), Register Page, Login Page, User Main Page (Buttons and "Welcome Back").
 * User Pages (Include taskbar to move from each of those to each): Edit profile, Manage User's Parking, Add User Parking, View Rented Parkings, Search for new Parking
 
-3. Anny: We work in CSS. For us to work properly with changes of colors/strings we shall have an external resource css to work with (Like in Android). The file will contain the resources and then if one of the resources is problematic we'll change it in the file and not in every instance of it in the file. We shall prepare this one.
-   Eric: We should create our CSS in a way that will allow us to easily modify the website in the future. We should have a class a class that defines our primary/secondary colors. This is the way to start and in the future we'll add one for strings if needed.
+3. Anny: We work in CSS. For us to work properly with changes of colors/strings we shall have an external resource 
+css to work with (Like in Android). The file will contain the resources and then if one of the resources is 
+problematic we'll change it in the file and not in every instance of it in the file. We shall prepare this one.
+
+   Eric: We should create our CSS in a way that will allow us to easily modify the website in the future. We should 
+have a class a class that defines our primary/secondary colors. This is the way to start and in the future we'll add one for strings if needed.
+
 
 Issues:
 * Create the class the defines the primary/secondary colors. Logically it's connected to the design, so it should we go with the design's issues.
 
 4. Elad: We should start designing the Bootstrap template to start from. And change it to our needs.
+
 
 Issues:
 * Choose a Bootstrap template and change it to suit our needs.
