@@ -7,6 +7,7 @@ Welcome to the team3 wiki!
 * [Meeting Number 4: The Timely Scrap of the School Project and renewal of the Parking Project](https://github.com/TechnionYP5779/team3/wiki/Meeting-Number-4:-The-Timely-Scrap-of-the-School-Project-and-renewal-of-the-Parking-Project)
 * [Virtual Number Meeting 1: Planning Survey](https://github.com/TechnionYP5779/team3/wiki/Virtual-Number-Meeting-1)
 * [Meeting Number 5: Reevaluate workflow and opening issues for the parking project](https://github.com/TechnionYP5779/team3/wiki/Meeting-Number-5:-Reevaluate-workflow-and-opening-issues-for-the-parking-project)
+* [Virtual Meeting Number 2: Escalation of work on the parking Project](https://github.com/TechnionYP5779/team3/wiki/Virtual-Meeting-Number-2:-Escalation-of-work-on-the-parking-Project)
 
 ### Schedule
 [Project Schedule](https://github.com/TechnionYP5779/team3/wiki/Project-Schedule)
