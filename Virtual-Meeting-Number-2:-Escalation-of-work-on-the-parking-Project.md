@@ -70,3 +70,5 @@ Issues:
 * Add Server Class for work with Servlets
 
 NOTICE: We should not forget Wednesday - work with Pull requests, update in the personal work what have you done, keep the staff updated via Wiki or the Telegram Group.
+
+### Next Meeting: On Monday afternoon. Details further on.
