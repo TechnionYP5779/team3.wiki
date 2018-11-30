@@ -64,6 +64,9 @@ Issues:
 Issues:
 * Choose a Bootstrap template and change it to suit our needs.
 
+5. Anny: We Should  add class for the Server to work with Servlets.
+
+Issues:
+* Add Server Class for work with Servlets
+
 NOTICE: We should not forget Wednesday - work with Pull requests, update in the personal work what have you done, keep the staff updated via Wiki or the Telegram Group.
-
-
