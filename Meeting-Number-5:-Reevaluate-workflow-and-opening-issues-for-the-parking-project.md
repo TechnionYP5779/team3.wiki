@@ -14,6 +14,7 @@
 **Pull**
 1. git checkout master
 2. git pull
+<br>
 **Push**
 1. git checkout -b feature-branch
 2. git status
