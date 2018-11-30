@@ -11,17 +11,17 @@
 6. Daniela Dagan
 
 ### New Git workflow:
-**Pull**
+### Pull
 1. git checkout master
 2. git pull
-<br>
-**Push**
+
+### Push
 1. git checkout -b feature-branch
 2. git status
 3. git add .
 4. git commit -m "relevant comment"
 5. git push
-**Approve Pull Requests**
+### Approve Pull Requests
 1. Go to tab Pull Requests in github
 2. Find the request
 3. Review it
