@@ -11,21 +11,7 @@
 6. Daniela Dagan
 
 ### New Git workflow:
-### Pull
-1. git checkout master
-2. git pull
-
-### Push
-1. git checkout -b feature-branch
-2. git status
-3. git add .
-4. git commit -m "relevant comment"
-5. git push
-### Approve Pull Requests
-1. Go to tab Pull Requests in github
-2. Find the request
-3. Review it
-4. Accept or Reject it appropriately
+Check out [here](https://github.com/TechnionYP5779/team3/wiki/Git-Flow)
 
 ### Parking 
 Basic issues were created like deciding technology and designing the web pages and DB schema. <br>
