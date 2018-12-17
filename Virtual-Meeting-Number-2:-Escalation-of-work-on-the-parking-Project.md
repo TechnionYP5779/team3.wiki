@@ -9,7 +9,7 @@ Attendance:
 3. Ilia Smagloy
 4. Eric Kiel
 5. Elad Yundler
-6. Ranni Jammal
+6. Rani Jammal
 7. Yaniv "the ghost" Baldinger
 
 
