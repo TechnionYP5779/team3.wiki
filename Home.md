@@ -18,3 +18,6 @@ Welcome to the team3 wiki!
 ### Work conventions
 [Correct Git workflow](https://github.com/TechnionYP5779/team3/wiki/Git-Flow)
 [Cleanup](https://github.com/TechnionYP5779/team3/wiki/Importing-Cleanup-File)
+
+### About
+[User stories](https://github.com/TechnionYP5779/team3/wiki/User-stories)
