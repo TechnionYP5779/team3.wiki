@@ -12,6 +12,9 @@ Welcome to the team3 wiki!
 ### Schedule
 [Project Schedule](https://github.com/TechnionYP5779/team3/wiki/Project-Schedule)
 
+### Help
+[Running the parking project](https://github.com/TechnionYP5779/team3/wiki/Help:-how-to-run-the-parking-project)
+
 ### Work conventions
 [Correct Git workflow](https://github.com/TechnionYP5779/team3/wiki/Git-Flow)
 [Cleanup](https://github.com/TechnionYP5779/team3/wiki/Importing-Cleanup-File)
