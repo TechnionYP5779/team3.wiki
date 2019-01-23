@@ -1,9 +1,8 @@
 Welcome to the team3 wiki!
 
 
-### Presentation & Video
-[Our Work In Sprint 1 Presented (
-### Schedule
+
+### Presentation&Video
 [Project Schedule](https://technionmail-my.sharepoint.com/:p:/g/personal/eladyundler_campus_technion_ac_il/EaEfXXrLk8ZAsgbfI9_MkFwBUYVlHYKLBsoFVlSP3odFCA?e=cEg6Du)
 
 ### Meetings
