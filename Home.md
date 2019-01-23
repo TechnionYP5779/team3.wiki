@@ -1,5 +1,11 @@
 Welcome to the team3 wiki!
 
+
+### Presentation & Video
+[Our Work In Sprint 1 Presented (
+### Schedule
+[Project Schedule](https://technionmail-my.sharepoint.com/:p:/g/personal/eladyundler_campus_technion_ac_il/EaEfXXrLk8ZAsgbfI9_MkFwBUYVlHYKLBsoFVlSP3odFCA?e=cEg6Du)
+
 ### Meetings
 * [Meeting Number 1: Project Ideas and Logical Deadline](https://github.com/TechnionYP5779/team3/wiki/Meeting-Number-1:-Project-Ideas-and-Logical-Deadline)
 * [Meeting Number 2: Closing issues & digging into to our idea](https://github.com/TechnionYP5779/team3/wiki/Meeting-Number-2:-Closing-issues-&-digging-into-to-our-idea)
